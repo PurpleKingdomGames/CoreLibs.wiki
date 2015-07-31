@@ -1,7 +1,7 @@
 # BinaryHeap(*T*) Class
  
 
-\[Missing <summary> documentation for "T:PurpleKingdomGames.Core.Collections.BinaryHeap`1"\]
+A binary heap implementation for any types that extend IComparable
 
 
 ## Inheritance Hierarchy
@@ -19,7 +19,7 @@ where T : IComparable
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:PurpleKingdomGames.Core.Collections.BinaryHeap`1"\]</dd></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd>Any type that extends IComparable</dd></dl>&nbsp;
 The BinaryHeap(T) type exposes the following members.
 
 
@@ -29,7 +29,8 @@ Initializes a new instance of the BinaryHeap(T) class</td></tr></table>&nbsp;
 <a href="#binaryheap(*t*)-class">Back to Top</a>
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Add">Add</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Add">Add</a></td><td>
+Add a single item to the heap</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td>
 Determines whether the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> is equal to the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td>
 Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
@@ -37,15 +38,19 @@ Allows an object to try to free resources and perform other cleanup operations b
 Serves as a hash function for a particular type.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td>
 Gets the type of the current instance.
- (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_IndexOf">IndexOf</a></td><td /></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td>
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_IndexOf">IndexOf</a></td><td>
+Gets the index of the specified item in the heap</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td>
 Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.
- (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Remove">Remove</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Sort">Sort</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
+ (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Remove">Remove</a></td><td>
+Get the lowest value from the top of the heap</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Sort">Sort</a></td><td>
+Resort the heap from the specified index. Used when an items value changes</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td>
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
 <a href="#binaryheap(*t*)-class">Back to Top</a>
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Count">Count</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Count">Count</a></td><td>
+The number of items on the heap</td></tr></table>&nbsp;
 <a href="#binaryheap(*t*)-class">Back to Top</a>
 
 ## See Also

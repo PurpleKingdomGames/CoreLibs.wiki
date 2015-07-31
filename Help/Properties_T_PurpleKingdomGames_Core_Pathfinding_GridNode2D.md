@@ -5,7 +5,9 @@ The <a href="T_PurpleKingdomGames_Core_Pathfinding_GridNode2D">GridNode2D</a> ty
 
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Passable">Passable</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Penalty">Penalty</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Passable">Passable</a></td><td>
+Whether or not a path can cross through this node</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Penalty">Penalty</a></td><td>
+The penalty for passing through this node</td></tr></table>&nbsp;
 <a href="#gridnode2d-properties">Back to Top</a>
 
 ## See Also

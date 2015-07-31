@@ -1,7 +1,7 @@
 # GridNode2D.Passable Property 
  
 
-\[Missing <summary> documentation for "P:PurpleKingdomGames.Core.Pathfinding.GridNode2D.Passable"\]
+Whether or not a path can cross through this node
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core_Pathfinding">PurpleKingdomGames.Core.Pathfinding</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 

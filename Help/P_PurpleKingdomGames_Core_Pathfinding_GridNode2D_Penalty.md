@@ -1,7 +1,7 @@
 # GridNode2D.Penalty Property 
  
 
-\[Missing <summary> documentation for "P:PurpleKingdomGames.Core.Pathfinding.GridNode2D.Penalty"\]
+The penalty for passing through this node
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core_Pathfinding">PurpleKingdomGames.Core.Pathfinding</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 

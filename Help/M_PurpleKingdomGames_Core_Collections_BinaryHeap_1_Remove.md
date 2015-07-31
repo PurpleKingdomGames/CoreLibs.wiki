@@ -1,7 +1,7 @@
 # BinaryHeap(*T*).Remove Method 
  
 
-\[Missing <summary> documentation for "M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Remove"\]
+Get the lowest value from the top of the heap
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core_Collections">PurpleKingdomGames.Core.Collections</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 

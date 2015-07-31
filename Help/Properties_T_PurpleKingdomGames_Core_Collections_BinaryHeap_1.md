@@ -5,7 +5,8 @@ The <a href="T_PurpleKingdomGames_Core_Collections_BinaryHeap_1">BinaryHeap(T)</
 
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Count">Count</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Collections_BinaryHeap_1_Count">Count</a></td><td>
+The number of items on the heap</td></tr></table>&nbsp;
 <a href="#binaryheap(*t*)-properties">Back to Top</a>
 
 ## See Also

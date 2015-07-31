@@ -1,7 +1,7 @@
 # Point2D.Addition Operator 
  
 
-\[Missing <summary> documentation for "M:PurpleKingdomGames.Core.Point2D.op_Addition(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)"\]
+Adds 2 points together by adding the X and Y positions
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core">PurpleKingdomGames.Core</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 

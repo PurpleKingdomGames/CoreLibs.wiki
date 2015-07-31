@@ -1,7 +1,7 @@
 # GridNode2D.Position Field
  
 
-\[Missing <summary> documentation for "F:PurpleKingdomGames.Core.Pathfinding.GridNode2D.Position"\]
+Get the position of this node in world space
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core_Pathfinding">PurpleKingdomGames.Core.Pathfinding</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 

@@ -1,7 +1,7 @@
 # GridNode2D Structure
  
 
-\[Missing <summary> documentation for "T:PurpleKingdomGames.Core.Pathfinding.GridNode2D"\]
+Stores a node on a grid with a location in world space, penalty, and whether it's passable
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core_Pathfinding">PurpleKingdomGames.Core.Pathfinding</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -17,7 +17,7 @@ The GridNode2D type exposes the following members.
 
 ## Constructors
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_PurpleKingdomGames_Core_Pathfinding_GridNode2D__ctor">GridNode2D</a></td><td>
-Initializes a new instance of the GridNode2D class</td></tr></table>&nbsp;
+Create a new grid node</td></tr></table>&nbsp;
 <a href="#gridnode2d-structure">Back to Top</a>
 
 ## Methods
@@ -33,11 +33,14 @@ Returns the fully qualified type name of this instance.
 <a href="#gridnode2d-structure">Back to Top</a>
 
 ## Fields
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Position">Position</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public field](media/pubfield.gif "Public field")</td><td><a href="F_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Position">Position</a></td><td>
+Get the position of this node in world space</td></tr></table>&nbsp;
 <a href="#gridnode2d-structure">Back to Top</a>
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Passable">Passable</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Penalty">Penalty</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Passable">Passable</a></td><td>
+Whether or not a path can cross through this node</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PurpleKingdomGames_Core_Pathfinding_GridNode2D_Penalty">Penalty</a></td><td>
+The penalty for passing through this node</td></tr></table>&nbsp;
 <a href="#gridnode2d-structure">Back to Top</a>
 
 ## See Also

@@ -1,7 +1,7 @@
 # BinaryHeap(*T*).Sort Method 
  
 
-\[Missing <summary> documentation for "M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Sort(System.Int32)"\]
+Resort the heap from the specified index. Used when an items value changes
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core_Collections">PurpleKingdomGames.Core.Collections</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -16,7 +16,10 @@ public void Sort(
 
 
 #### Parameters
-&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="index"/> documentation for "M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Sort(System.Int32)"\]</dd></dl>
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The index of the item that changed value</dd></dl>
+
+## Exceptions
+&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">ArgumentOutOfRangeException</a></td><td>If the index is out of range</td></tr></table>
 
 ## See Also
 

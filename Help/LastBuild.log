@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder" version="2015.5.2.0" projectFile="D:\Users\hobnob\CoreLibs.wiki\PurpleKingdomGamesCore.shftproj.shfbproj" started="24/07/2015 17:58:37">
+<shfbBuild product="Sandcastle Help File Builder" version="2015.5.2.0" projectFile="D:\Users\hobnob\CoreLibs.wiki\PurpleKingdomGamesCore.shftproj.shfbproj" started="31/07/2015 15:36:04">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -7,16 +7,13 @@ Locating components in the following folder(s):
    D:\Users\hobnob\CoreLibs.wiki
 Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
 </buildStep>
-<buildStep step="ClearWorkFolder">
-Clearing working folder...
-</buildStep>
 <buildStep step="ValidatingDocumentationSources">
 Validating and copying documentation source information
 Source: D:\Users\hobnob\CoreLibs\PurpleKingdomGamesCore.sln
     Found project &#39;D:\Users\hobnob\CoreLibs\PurpleKingdomGamesCore\PurpleKingdomGamesCore.csproj&#39;
 
 Parsing project files
-    Found assembly &#39;D:\Users\hobnob\CoreLibs\PurpleKingdomGamesCore\bin\Debug\PurpleKingdomGamesCore.dll&#39;
+    Found assembly &#39;D:\Users\hobnob\CoreLibs\PurpleKingdomGamesCore\bin\Release\PurpleKingdomGamesCore.dll&#39;
 
 References to include (excluding framework assemblies):
     nunit.core
@@ -24,20 +21,22 @@ References to include (excluding framework assemblies):
     nunit.framework
     nunit.util
     NUnit.VisualStudio.TestAdapter
-SHFB: Warning BE0062: No XML comments files found.  The help file will not contain any member comments.
+
+Copying XML comments files
+    D:\Users\hobnob\CoreLibs\PurpleKingdomGamesCore\bin\Release\PurpleKingdomGamesCore.XML -&gt; D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\PurpleKingdomGamesCore.XML
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00.0410
+    Last step completed in 00:00:00.0620
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0030
+    Last step completed in 00:00:00.0170
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
-Build started 24/07/2015 17:58:38.
+Build started 31/07/2015 15:36:05.
 Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
@@ -56,13 +55,13 @@ Done Building Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\Generat
 
 Build succeeded.
 
-Time Elapsed 00:00:00.65
-    Last step completed in 00:00:00.7420
+Time Elapsed 00:00:00.83
+    Last step completed in 00:00:01.0151
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
-Build started 24/07/2015 17:58:39.
+Build started 31/07/2015 15:36:06.
 Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2015.5.2.0)
@@ -83,26 +82,26 @@ Done Building Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\Transfo
 
 Build succeeded.
 
-Time Elapsed 00:00:00.49
-    Last step completed in 00:00:00.6770
+Time Elapsed 00:00:00.70
+    Last step completed in 00:00:00.7780
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0760
+    Last step completed in 00:00:00.0430
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
 No additional content to copy
-    Last step completed in 00:00:00.0150
+    Last step completed in 00:00:00.0070
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
-    Last step completed in 00:00:00.0060
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
-Build started 24/07/2015 17:58:40.
+Build started 31/07/2015 15:36:07.
 Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2015.5.2.0)
@@ -113,9 +112,9 @@ Done Building Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\Generat
 
 Build succeeded.
 
-Time Elapsed 00:00:00.14
+Time Elapsed 00:00:00.15
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.3220
+    Last step completed in 00:00:00.2410
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
@@ -125,12 +124,12 @@ Creating Sandcastle configuration files...
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
 D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\sandcastle.config
-    Last step completed in 00:00:00.0710
+    Last step completed in 00:00:00.0720
 </buildStep>
 <buildStep step="BuildReferenceTopics">
 Building reference help topics...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
-Build started 24/07/2015 17:58:40.
+Build started 31/07/2015 15:36:07.
 Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj&quot; on node 1 (default targets).
 BuildReferenceTopics:
   BuildAssembler (v2015.5.2.0)
@@ -139,73 +138,41 @@ BuildReferenceTopics:
   Loading configuration...
   Processing topics...
 BuildAssembler : warning : ShowMissingComponent: [N:PurpleKingdomGames.Core] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [T:PurpleKingdomGames.Core.Point2D] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.#ctor(System.Single,System.Single)] Missing &lt;param name=&quot;x&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.#ctor(System.Single,System.Single)] Missing &lt;param name=&quot;y&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.Equals(PurpleKingdomGames.Core.Point2D)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.Equals(PurpleKingdomGames.Core.Point2D)] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.Equals(PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;point&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.Equals(System.Object)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.Equals(System.Object)] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.Equals(System.Object)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.GetHashCode] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.GetHashCode] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Addition(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Addition(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Addition(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;point1&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Addition(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;point2&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Equality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Equality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Equality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;point1&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Equality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;point2&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Inequality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Inequality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Inequality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;point1&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Point2D.op_Inequality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;point2&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [F:PurpleKingdomGames.Core.Point2D.X] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [F:PurpleKingdomGames.Core.Point2D.Y] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [N:PurpleKingdomGames.Core.Collections] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [T:PurpleKingdomGames.Core.Collections.BinaryHeap`1] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [T:PurpleKingdomGames.Core.Collections.BinaryHeap`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Add(`0)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Add(`0)] Missing &lt;param name=&quot;item&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [P:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Count] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.IndexOf(`0)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.IndexOf(`0)] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.IndexOf(`0)] Missing &lt;param name=&quot;item&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Remove] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Remove] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Sort(System.Int32)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.Sort(System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [N:PurpleKingdomGames.Core.Pathfinding] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [T:PurpleKingdomGames.Core.Pathfinding.GridNode2D] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Pathfinding.GridNode2D.#ctor(PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;position&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [P:PurpleKingdomGames.Core.Pathfinding.GridNode2D.Passable] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [P:PurpleKingdomGames.Core.Pathfinding.GridNode2D.Penalty] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [F:PurpleKingdomGames.Core.Pathfinding.GridNode2D.Position] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [N:PurpleKingdomGames.Core.Pathfinding.Seekers] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [T:PurpleKingdomGames.Core.Pathfinding.Seekers.AStar] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Pathfinding.Seekers.AStar.Seek(PurpleKingdomGames.Core.Pathfinding.GridNode2D[0:,0:],PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;summary&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Pathfinding.Seekers.AStar.Seek(PurpleKingdomGames.Core.Pathfinding.GridNode2D[0:,0:],PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;returns&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Pathfinding.Seekers.AStar.Seek(PurpleKingdomGames.Core.Pathfinding.GridNode2D[0:,0:],PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;grid&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Pathfinding.Seekers.AStar.Seek(PurpleKingdomGames.Core.Pathfinding.GridNode2D[0:,0:],PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;start&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:PurpleKingdomGames.Core.Pathfinding.Seekers.AStar.Seek(PurpleKingdomGames.Core.Pathfinding.GridNode2D[0:,0:],PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)] Missing &lt;param name=&quot;target&quot;/&gt; documentation [D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj]
   Processed 39 topic(s)
-  52 warning(s)
+  19 warning(s)
   CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 2 of 15.
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
+  ResolveReferenceLinksComponent: New MSDN content ID cache size: 15 entries
 Done Building Project &quot;D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\BuildReferenceTopics.proj&quot; (default targets).
 
 Build succeeded.
 
-Time Elapsed 00:00:09.37
-    Last step completed in 00:00:09.6836
+Time Elapsed 00:00:14.58
+    Last step completed in 00:00:14.6988
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
 
 Clearing any prior web/markdown output
-    Last step completed in 00:00:00.0360
+    Last step completed in 00:00:00.0390
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -250,15 +217,15 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; D:\Users\hobnob\CoreLibs.wiki\SandboxWorking\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.1200
+    Last step completed in 00:00:00.1500
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0010
+    Last step completed in 00:00:00.0020
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0010
+    Last step completed in 00:00:00.0020
 </buildStep>
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
@@ -266,15 +233,15 @@ Generating markdown content...
   Finished generating 39 topics
   Copying content to output folder...
   Finished copying 82 files
-    Last step completed in 00:00:00.3680
+    Last step completed in 00:00:00.4240
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.0280
+    Last step completed in 00:00:00.0270
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 24/07/2015 17:58:50.  Total time: 00:00:13.1708
+Build completed successfully at 31/07/2015 15:36:22.  Total time: 00:00:18.8691
 
 </buildStep>
 </shfbBuild>

@@ -1,7 +1,7 @@
 # Point2D.GetHashCode Method 
  
 
-\[Missing <summary> documentation for "M:PurpleKingdomGames.Core.Point2D.GetHashCode"\]
+Identify an object in a hash-based collection
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core">PurpleKingdomGames.Core</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 

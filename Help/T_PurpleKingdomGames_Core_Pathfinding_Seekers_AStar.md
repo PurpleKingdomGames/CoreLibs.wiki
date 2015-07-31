@@ -1,7 +1,7 @@
 # AStar Class
  
 
-\[Missing <summary> documentation for "T:PurpleKingdomGames.Core.Pathfinding.Seekers.AStar"\]
+Contains methods for seeking a target within a specified grid using the A* pathfind algorith
 
 
 ## Inheritance Hierarchy
@@ -19,7 +19,8 @@ The AStar type exposes the following members.
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_PurpleKingdomGames_Core_Pathfinding_Seekers_AStar_Seek">Seek</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_PurpleKingdomGames_Core_Pathfinding_Seekers_AStar_Seek">Seek</a></td><td>
+Seek a target in a 2-dimensional grid</td></tr></table>&nbsp;
 <a href="#astar-class">Back to Top</a>
 
 ## See Also

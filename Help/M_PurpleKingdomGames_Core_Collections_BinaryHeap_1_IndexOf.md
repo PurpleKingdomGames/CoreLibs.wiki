@@ -1,7 +1,7 @@
 # BinaryHeap(*T*).IndexOf Method 
  
 
-\[Missing <summary> documentation for "M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.IndexOf(`0)"\]
+Gets the index of the specified item in the heap
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core_Collections">PurpleKingdomGames.Core.Collections</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -16,10 +16,10 @@ public int IndexOf(
 
 
 #### Parameters
-&nbsp;<dl><dt>item</dt><dd>Type: <a href="T_PurpleKingdomGames_Core_Collections_BinaryHeap_1">*T*</a><br />\[Missing <param name="item"/> documentation for "M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.IndexOf(`0)"\]</dd></dl>
+&nbsp;<dl><dt>item</dt><dd>Type: <a href="T_PurpleKingdomGames_Core_Collections_BinaryHeap_1">*T*</a><br />The item to search for</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />\[Missing <returns> documentation for "M:PurpleKingdomGames.Core.Collections.BinaryHeap`1.IndexOf(`0)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />Returns zero or more on success. -1 on failure
 
 ## See Also
 

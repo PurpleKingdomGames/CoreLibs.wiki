@@ -1,7 +1,7 @@
 # Point2D Constructor 
  
 
-Initializes a new instance of the <a href="T_PurpleKingdomGames_Core_Point2D">Point2D</a> class
+Creates a new point in world space with the co-ordinates supplied
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core">PurpleKingdomGames.Core</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -17,7 +17,7 @@ public Point2D(
 
 
 #### Parameters
-&nbsp;<dl><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="x"/> documentation for "M:PurpleKingdomGames.Core.Point2D.#ctor(System.Single,System.Single)"\]</dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="y"/> documentation for "M:PurpleKingdomGames.Core.Point2D.#ctor(System.Single,System.Single)"\]</dd></dl>
+&nbsp;<dl><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />The x position of this point</dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />The y position of this point</dd></dl>
 
 ## See Also
 

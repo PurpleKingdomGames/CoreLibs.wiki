@@ -1,7 +1,7 @@
 # Point2D.Inequality Operator 
  
 
-\[Missing <summary> documentation for "M:PurpleKingdomGames.Core.Point2D.op_Inequality(PurpleKingdomGames.Core.Point2D,PurpleKingdomGames.Core.Point2D)"\]
+etermines whether the two points are different from each other
 
 **Namespace:**&nbsp;<a href="N_PurpleKingdomGames_Core">PurpleKingdomGames.Core</a><br />**Assembly:**&nbsp;PurpleKingdomGamesCore (in PurpleKingdomGamesCore.dll) Version: 1.0.0.0 (1.0.0.0)
 
